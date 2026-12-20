@@ -15,7 +15,7 @@ Electronics and Communication Engineering undergraduate at Vasavi College of Eng
 | [SAHAYAK LoRa mesh](https://github.com/sphoorthi340-bit/Sahayak-v2.0) | [Replay a route](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/mesh/) | Deterministic Python scenarios and firmware; physical RF coverage and energy need measurements |
 | [Signal conditioning](https://github.com/sphoorthi340-bit/opamp-signal-conditioning) | [Calculate the signal chain](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/signal/) | LM35/LM358 math and firmware conversion checks; assembled-circuit calibration remains open |
 | [ESP32 authenticated chat](https://github.com/sphoorthi340-bit/esp32-secure-communication) | [Follow a message](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/message/) | Browser AES and recorded host ChaCha reference; radio is illustrative, with device timing and replay protection unverified |
-| [SAHAYAK dashboard](https://github.com/sphoorthi340-bit/sahayak) | [Run an offline drill](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/incident/) | Existing React role views with fictional local reports; distinct from the LoRa mesh |
+| [SAHAYAK dashboard](https://github.com/sphoorthi340-bit/sahayak) | [Start an incident drill](https://sahayak-incident-demo.onrender.com/) | Real FastAPI/SQLite/SSE with isolated fictional guest events; distinct from the LoRa mesh |
 
 ## Applications and experiments
 
