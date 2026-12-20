@@ -1,32 +1,27 @@
+![Original blueprint illustration with an ideal signal response; not a bench measurement](assets/engineering-banner.svg)
+
 # Shashank Sphoorthi
 
-Electronics and Communication Engineering undergraduate at Vasavi College of Engineering, Hyderabad. I am pursuing embedded systems, hardware validation, digital systems, IoT and intelligent engineering applications.
+Electronics and Communication Engineering undergraduate at Vasavi College of Engineering, Hyderabad. I build embedded systems and inspect what happens when signals get noisy, links fail or devices lose connectivity.
 
-I use practical projects to explore microcontroller firmware, communication protocols, electronics, engineering simulations and the software around them.
+[Explore the LoRa mesh](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/mesh/) · [Follow an authenticated message](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/message/) · [Try the sensor lab](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/signal/)
 
-[Portfolio](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/shashank-sphoorthi/) · [Email](mailto:sphoorthi340@gmail.com)
+[Portfolio and case studies](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/shashank-sphoorthi/) · [Email](mailto:sphoorthi340@gmail.com)
 
-## Engineering projects
+## Embedded systems and electronics
 
-| Project | Work in the repository | Validation still needed |
-| --- | --- | --- |
-| [SAHAYAK LoRa mesh](https://github.com/sphoorthi340-bit/Sahayak-v2.0) | ESP32 disaster communication prototype with multi-metric routing, bounded forwarding, duplicate suppression, Python telemetry and deterministic failure scenarios | Physical radio coverage, energy use and route recovery |
-| [ESP32 authenticated communication](https://github.com/sphoorthi340-bit/esp32-secure-communication) | Two-node ESP-NOW chat with keypad/OLED, AES-128-GCM and ChaCha20-Poly1305; host reference-vector tests and firmware build instructions | Current-protocol board measurements, replay resistance and key rotation |
-| [Signal conditioning](https://github.com/sphoorthi340-bit/opamp-signal-conditioning) | LM35 / LM358 sensor pipeline, filtering, calibrated ESP32 ADC conversion and OLED output; host conversion tests | Bench calibration against a reference thermometer |
-| [SAHAYAK dashboard prototype](https://github.com/sphoorthi340-bit/sahayak) | Related ESP-NOW / local AI disaster-response software with FastAPI, SQLite, React PWA and labelled simulation | Live hardware, model and field validation |
+| Project | Try it | Evidence and boundary |
+|---|---|---|
+| [SAHAYAK LoRa mesh](https://github.com/sphoorthi340-bit/Sahayak-v2.0) | [Replay a route](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/mesh/) | Deterministic Python scenarios and firmware; physical RF coverage and energy need measurements |
+| [Signal conditioning](https://github.com/sphoorthi340-bit/opamp-signal-conditioning) | [Calculate the signal chain](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/signal/) | LM35/LM358 math and firmware conversion checks; assembled-circuit calibration remains open |
+| [ESP32 authenticated chat](https://github.com/sphoorthi340-bit/esp32-secure-communication) | [Follow a message](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/message/) | Browser AES and recorded host ChaCha reference; radio is illustrative, with device timing and replay protection unverified |
+| [SAHAYAK dashboard](https://github.com/sphoorthi340-bit/sahayak) | [Run an offline drill](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/incident/) | Existing React role views with fictional local reports; distinct from the LoRa mesh |
 
-These are prototypes and learning projects. Software simulations and host tests are identified separately from physical measurements.
+## Applications and experiments
 
-## Software and intelligent applications
+- [StitchFlow](https://stitchflow-guest-demo.onrender.com/): the existing Express/SQLite app with isolated, expiring guest shops and simulated payments.
+- [Odisha rice inference](https://odisha-rice-predictor-i3mgr7kaaayr3nnzuspzks.streamlit.app/): real saved-model inference on a 12-row example dataset; not agronomic advice.
+- [Notification decision lab](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/decision/): seeded branches from five actual Python task simulators. Team Praxis attribution is preserved; manual replay is not trained inference.
+- [Rebuild](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/rebuild/): actual Flutter feature widgets with local fictional data, reset and no Firebase initialization in sample mode.
 
-- [Assistance / Jarvis](https://github.com/sphoorthi340-bit/Assistance): a personal AI assistant foundation with local model routing, memory, planning workflows and an existing dashboard. Stabilization is the current priority; future Obsidian import and automation remain design work.
-- [Notification Optimizer](https://github.com/sphoorthi340-bit/notification-optimizer): simulated notification decision tasks, fatigue models and grading for reinforcement-learning experiments.
-- [Odisha rice predictor](https://github.com/sphoorthi340-bit/odisha-rice-predictor): a Streamlit crop-yield modelling prototype; dataset provenance and field validity need review.
-- [Project Rebuild](https://github.com/sphoorthi340-bit/Rebuild-Transformation-Tracker): a Flutter personal tracking application with Firebase integration that requires local owner configuration.
-- [DJSV / StitchFlow](https://github.com/sphoorthi340-bit/DJSV): a tailoring-shop workflow application for customer, order and measurement management.
-
-## Current focus
-
-Microcontrollers and embedded C/C++, communication systems, signal conditioning, digital systems, reproducible engineering simulations and hardware/software validation. I am interested in opportunities to learn and contribute through embedded systems and IoT engineering work.
-
-[Engineering programme progress and continuation](docs/PORTFOLIO-PROGRESS.md)
+I am pursuing embedded systems, wireless communication, hardware validation, digital electronics and IoT opportunities. These are prototypes and learning projects. Software simulations, host checks and physical evidence are identified separately in each case study.
