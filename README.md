@@ -4,7 +4,7 @@
 
 <p><strong>Eight demos, with architecture diagrams, design decisions and source code.</strong><br><a href="assets/field-radio-poster-v1.webp">Static cover</a> · Cover: artist’s concept illustration, not my hardware.</p>
 
-<p>I’m Shashank, an ECE undergraduate at Vasavi College of Engineering, Hyderabad. I build embedded systems and test what happens when a radio link drops. I’m also exploring how much an AI model can do on the device itself, offline.</p>
+<p>I’m Shashank, an ECE undergraduate at Vasavi College of Engineering, Hyderabad, building embedded systems and testing what happens when a radio link drops. I’m also exploring how much an AI model can do on the device itself, offline.</p>
 
 <details>
 <summary><strong>Can the SOS still get through?</strong></summary>
