@@ -68,6 +68,6 @@ if args.website:
     target=args.website/'assets'; target.mkdir(exist_ok=True)
     device=base.copy();draw=ImageDraw.Draw(device)
     # Remove only a residual fragment of the master headline, outside the device.
-    draw.rectangle((760,205,915,304),fill=PETROL)
+    device.paste(base.crop((760,310,915,409)),(760,205))
     device.crop((760,0,2172,724)).save(target/'field-radio-device-v1.webp',quality=88)
     base.resize((1200,400),Image.Resampling.LANCZOS).save(target/'field-radio-social-v1.webp',quality=87)
