@@ -1,27 +1,26 @@
-![Original blueprint illustration with an ideal signal response; not a bench measurement](assets/engineering-banner.svg)
+<a href="https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/field-radio-poster-v1.webp"><img src="assets/field-radio-route-v1.gif" width="100%" alt="Explore Shashank Sphoorthi’s portfolio. Concept illustration of a handheld field radio with an alternate route across a contour map."></picture></a>
 
-# Shashank Sphoorthi
+<h1><a href="https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/">Explore my engineering portfolio ↗</a></h1>
 
-Electronics and Communication Engineering undergraduate at Vasavi College of Engineering, Hyderabad. I build embedded systems and inspect what happens when signals get noisy, links fail or devices lose connectivity.
+<p><strong>Eight demos, with architecture diagrams, design decisions and source code.</strong><br><a href="assets/field-radio-poster-v1.webp">Static cover</a> · Cover: artist’s concept illustration, not my hardware.</p>
 
-[Explore the LoRa mesh](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/mesh/) · [Follow an authenticated message](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/message/) · [Try the sensor lab](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/signal/)
+<p>I’m Shashank, an ECE undergraduate at Vasavi College of Engineering, Hyderabad. I build embedded systems and test what happens when a radio link drops. I’m also exploring how much an AI model can do on the device itself, offline.</p>
 
-[Portfolio and case studies](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/) · [LinkedIn](https://www.linkedin.com/in/shashank-sphoorthi/) · [Email](mailto:sphoorthi340@gmail.com)
+<details>
+<summary><strong>Can the SOS still get through?</strong></summary>
+<p>In my SAHAYAK simulation, a message follows <code>5 → 2 → 1</code>. Halfway through, relay <strong>2</strong> goes offline. Would you retry the same route or calculate a new one?</p>
 
-## Embedded systems and electronics
 
-| Project | Try it | Evidence and boundary |
-|---|---|---|
-| [SAHAYAK LoRa mesh](https://github.com/sphoorthi340-bit/Sahayak-v2.0) | [Replay a route](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/mesh/) | Deterministic Python scenarios and firmware; physical RF coverage and energy need measurements |
-| [Signal conditioning](https://github.com/sphoorthi340-bit/opamp-signal-conditioning) | [Calculate the signal chain](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/signal/) | LM35/LM358 math and firmware conversion checks; assembled-circuit calibration remains open |
-| [ESP32 authenticated chat](https://github.com/sphoorthi340-bit/esp32-secure-communication) | [Follow a message](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/message/) | Browser AES and recorded host ChaCha reference; radio is illustrative, with device timing and replay protection unverified |
-| [SAHAYAK dashboard](https://github.com/sphoorthi340-bit/sahayak) | [Start an incident drill](https://sahayak-incident-demo.onrender.com/) | Real FastAPI/SQLite/SSE with isolated fictional guest events; distinct from the LoRa mesh |
+<p>Retrying through 2 keeps hitting the failed link. When I exclude relay 2 and run the scoring function again, it picks <code>5 → 4 → 1</code>. The new report reaches the base.</p>
+<p><a href="https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/mesh/">Replay the failure and recovery</a> · <a href="https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/projects/mesh/">Inspect the design</a></p>
+<p>This five-node scenario runs in software. My college demonstration used four physical nodes. The radio in the cover is concept art.</p>
+</details>
 
-## Applications and experiments
+<h2>Three things you can try</h2>
 
-- [StitchFlow](https://stitchflow-guest-demo.onrender.com/): the existing Express/SQLite app with isolated, expiring guest shops and simulated payments.
-- [Odisha rice inference](https://odisha-rice-predictor-i3mgr7kaaayr3nnzuspzks.streamlit.app/): real saved-model inference on a 12-row example dataset; not agronomic advice.
-- [Notification decision lab](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/decision/): seeded branches from five actual Python task simulators. Team Praxis attribution is preserved; manual replay is not trained inference.
-- [Rebuild](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/rebuild/): actual Flutter feature widgets with local fictional data, reset and no Firebase initialization in sample mode.
+<p><strong>SENSE</strong> · <a href="https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/signal/">Follow a temperature reading from the LM35 to the ESP32 ADC.</a></p>
+<p><strong>COMMUNICATE</strong> · <a href="https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/demos/message/">See how a receiver checks an authenticated message.</a></p>
+<p><strong>DECIDE</strong> · <a href="https://odisha-rice-predictor-i3mgr7kaaayr3nnzuspzks.streamlit.app/">Change the rainfall and compare rice yield estimates.</a> The hosted model may need a moment to wake up.</p>
 
-I am pursuing embedded systems, wireless communication, hardware validation, digital electronics and IoT opportunities. These are prototypes and learning projects. Software simulations, host checks and physical evidence are identified separately in each case study.
+<hr>
+<p><a href="https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/"><strong>All eight demos ↗</strong></a> · <a href="https://www.linkedin.com/in/shashank-sphoorthi-0b9445219/">LinkedIn</a> · <a href="mailto:sphoorthi340@gmail.com">Email</a></p>
